@@ -4,35 +4,219 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>1885</title>
-    <meta name="description" content="Holding page - we'll be live soon." />
+    <title>Code1885 Technologies Ltd</title>
+    <meta name="description"
+        content="Software engineering, secure systems, graph-based architectures, and applied AI infrastructure." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles.css" />
-    <link rel="icon" type="image/svg+xml"  href="logo.svg">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
 
 <body>
-    <main class="card">
-        <div class="stack">
-            <header>
-                <div class="logoWrap" aria-hidden="true">
-                    <img class="header_image" src="logo.svg"/>
-                </div>
-                <h1>Code1885: Laurie Ibbs</h1>
-                <p class="lead">Software Developer, Team Lead and Technology Researcher.</p>
-                <p>
-                    Feel free to drop me a line! laurie at code1885 dot com.
-                </p>
-            </header>
+    <div class="site-shell">
+        <header class="site-header" id="home">
+            <a class="brand" href="#home" aria-label="Code1885 Technologies Ltd home">
+                <img src="logo.svg" alt="" class="brand-mark" />
+                <span class="brand-text">Code1885</span>
+            </a>
 
-            <footer>
-                &copy; <span id="year"></span> Code1885. All rights reserved.
-            </footer>
-        </div>
-    </main>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="#home">Home</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="#work">Work</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a class="button button-small" href="mailto:laurie@code1885.com">Get in touch</a>
+        </header>
+
+        <main>
+            <section class="hero section-panel" aria-labelledby="hero-title">
+                <div class="hero-copy">
+                    <p class="eyebrow">Code1885 Technologies Ltd</p>
+                    <h1 id="hero-title">Engineering systems that are built to be tested.</h1>
+                    <p class="hero-text">
+                        Software engineering, secure systems, graph-based architectures, and applied AI infrastructure.
+                    </p>
+
+                    <div class="hero-actions" aria-label="Primary actions">
+                        <a class="button" href="mailto:laurie@code1885.com">Start a conversation</a>
+                        <a class="button button-secondary" href="#capabilities">Explore capabilities</a>
+                    </div>
+
+                    <dl class="hero-meta" aria-label="Leadership summary">
+                        <div>
+                            <dt>Lead</dt>
+                            <dd>Laurie Ibbs</dd>
+                        </div>
+                        <div>
+                            <dt>Focus</dt>
+                            <dd>Software Developer, Team Lead and Technology Researcher</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-visual" aria-label="Code1885 brand mark with graph nodes">
+                    <div class="node-field">
+                        <svg class="graph-edges" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <line x1="8" y1="69" x2="46" y2="85" />
+                            <line x1="46" y1="85" x2="90" y2="66" />
+                            <line x1="90" y1="66" x2="104" y2="91" />
+                            <line x1="46" y1="85" x2="22" y2="103" />
+                            <line x1="46" y1="85" x2="78" y2="104" />
+                            <line x1="22" y1="103" x2="78" y2="104" />
+                            <line x1="8" y1="69" x2="22" y2="103" />
+                        </svg>
+                        <a class="node node-coral" href="#about" aria-label="Jump to About section">
+                            <span class="node-label">Secure systems</span>
+                        </a>
+                        <a class="node node-yellow" href="#about" aria-label="Jump to About section">
+                            <span class="node-label">Applied AI</span>
+                        </a>
+                        <a class="node node-blue" href="#work" aria-label="Jump to Work section">
+                            <span class="node-label">Graph architecture</span>
+                        </a>
+                        <a class="node node-green" href="#about" aria-label="Jump to About section">
+                            <span class="node-label">Assurance</span>
+                        </a>
+                        <a class="node node-orange" href="#work" aria-label="Jump to Work section">
+                            <span class="node-label">Scale</span>
+                        </a>
+                        <a class="node node-magenta" href="#about" aria-label="Jump to About section">
+                            <span class="node-label">Research</span>
+                        </a>
+                    </div>
+                    <div class="brand-panel">
+                        <img src="logo.svg" alt="Code1885 logo" class="hero-logo" />
+                    </div>
+                </div>
+            </section>
+
+            <section class="capabilities" id="capabilities" aria-labelledby="capabilities-title">
+                <div class="section-heading">
+                    <p class="eyebrow">Capabilities</p>
+                    <h2 id="capabilities-title">Practical engineering depth, from prototype to production.</h2>
+                </div>
+
+                <div class="capability-grid">
+                    <article class="capability-card">
+                        <span class="card-index">01</span>
+                        <h3>Software Engineering</h3>
+                        <p>Designing and building maintainable web, data, and platform systems with clear operational boundaries.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index">02</span>
+                        <h3>Technical Leadership</h3>
+                        <p>Helping teams turn ambiguous requirements into dependable delivery plans, review habits, and system decisions.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index">03</span>
+                        <h3>Security &amp; Assurance</h3>
+                        <p>Security-aware architecture, verification checkpoints, identity boundaries, and sensible risk controls.</p>
+                    </article>
+                    <article class="capability-card">
+                        <span class="card-index">04</span>
+                        <h3>Research &amp; Graph AI</h3>
+                        <p>Applied AI infrastructure, graph modelling, knowledge systems, and tooling for explainable context.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="content-band" id="work" aria-labelledby="work-title">
+                <div>
+                    <p class="eyebrow">Selected work</p>
+                    <h2 id="work-title">Technology work with a bias toward clarity, resilience, and real-world constraints.</h2>
+                </div>
+                <div class="work-list">
+                    <article>
+                        <h3>Applied AI and secure delivery</h3>
+                        <p>Exploring how AI-assisted engineering changes review, assurance, and deployment practice.</p>
+                        <a href="talks/b_sides_2026.html">View BSides 2026 deck</a>
+                    </article>
+                    <article>
+                        <h3>Graph-based systems</h3>
+                        <p>Modelling connected domains where relationships, provenance, and context matter as much as records.</p>
+                    </article>
+                    <article>
+                        <h3>Engineering leadership</h3>
+                        <p>Guiding technical teams through delivery pressure without losing sight of security, maintainability, or trust.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="research-panel" id="about" aria-labelledby="research-title">
+                <div class="research-copy">
+                    <p class="eyebrow">Research direction</p>
+                    <h2 id="research-title">Building systems that can be understood, challenged, and improved.</h2>
+                    <p>
+                        Code1885 is focused on robust software foundations, graph-based modelling, secure operational
+                        patterns, and applied AI workflows that keep humans in the loop where judgement matters.
+                    </p>
+                </div>
+                <div class="research-metrics" aria-label="Research themes">
+                    <div>
+                        <span>01</span>
+                        <strong>Context-rich AI infrastructure</strong>
+                    </div>
+                    <div>
+                        <span>02</span>
+                        <strong>Security-aware engineering workflows</strong>
+                    </div>
+                    <div>
+                        <span>03</span>
+                        <strong>Graph models for complex domains</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-panel" id="contact" aria-labelledby="contact-title">
+                <div>
+                    <p class="eyebrow">Contact</p>
+                    <h2 id="contact-title">Have a system to design, review, or rescue?</h2>
+                    <p>For engineering leadership, applied AI, secure system design, and research-led software work.</p>
+                </div>
+                <a class="button" href="mailto:laurie@code1885.com">laurie@code1885.com</a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>&copy; <span id="year"></span> Code1885 Technologies Ltd. All rights reserved.</span>
+            <span>Laurie Ibbs</span>
+        </footer>
+    </div>
 
     <script>
-        // Update footer year
         document.getElementById('year').textContent = new Date().getFullYear();
+
+        const nodeField = document.querySelector('.node-field');
+        let animationFrame = 0;
+
+        if (nodeField) {
+            window.addEventListener('pointermove', function (event) {
+                const x = (event.clientX / window.innerWidth - 0.5) * 2;
+                const y = (event.clientY / window.innerHeight - 0.5) * 2;
+
+                window.cancelAnimationFrame(animationFrame);
+                animationFrame = window.requestAnimationFrame(function () {
+                    nodeField.style.setProperty('--graph-rotate-x', (y * -12).toFixed(2) + 'deg');
+                    nodeField.style.setProperty('--graph-rotate-y', (x * 8).toFixed(2) + 'deg');
+                    nodeField.style.setProperty('--graph-inverse-x', (y * 12).toFixed(2) + 'deg');
+                    nodeField.style.setProperty('--graph-inverse-y', (x * -8).toFixed(2) + 'deg');
+                });
+            });
+
+            window.addEventListener('pointerleave', function () {
+                nodeField.style.setProperty('--graph-rotate-x', '0deg');
+                nodeField.style.setProperty('--graph-rotate-y', '0deg');
+                nodeField.style.setProperty('--graph-inverse-x', '0deg');
+                nodeField.style.setProperty('--graph-inverse-y', '0deg');
+            });
+        }
     </script>
 </body>
 
