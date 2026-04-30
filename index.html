@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Code1885 Technologies Ltd</title>
+    <title>Code1885 Technologies</title>
     <meta name="description"
         content="Software engineering, secure systems, graph-based architectures, and applied AI infrastructure." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
 <body>
     <div class="site-shell">
         <header class="site-header" id="home">
-            <a class="brand" href="#home" aria-label="Code1885 Technologies Ltd home">
+            <a class="brand" href="#home" aria-label="Code1885 Technologies home">
                 <img src="logo.svg" alt="" class="brand-mark" />
                 <span class="brand-text">Code1885</span>
             </a>
@@ -32,20 +32,20 @@
                 <a href="#contact">Contact</a>
             </nav>
 
-            <a class="button button-small" href="mailto:laurie@code1885.com">Get in touch</a>
+            <a class="button button-small" href="#contact" data-email-link>Get in touch</a>
         </header>
 
         <main>
             <section class="hero section-panel" aria-labelledby="hero-title">
                 <div class="hero-copy">
-                    <p class="eyebrow">Code1885 Technologies Ltd</p>
+                    <p class="eyebrow">Code1885 Technologies</p>
                     <h1 id="hero-title">Engineering systems that are built to be tested.</h1>
                     <p class="hero-text">
                         Software engineering, secure systems, graph-based architectures, and applied AI infrastructure.
                     </p>
 
                     <div class="hero-actions" aria-label="Primary actions">
-                        <a class="button" href="mailto:laurie@code1885.com">Start a conversation</a>
+                        <a class="button" href="#contact" data-email-link>Start a conversation</a>
                         <a class="button button-secondary" href="#capabilities">Explore capabilities</a>
                     </div>
 
@@ -87,7 +87,7 @@
                         <a class="node node-orange" href="#work" aria-label="Jump to Work section">
                             <span class="node-label">Scale</span>
                         </a>
-                        <a class="node node-magenta" href="#about" aria-label="Jump to About section">
+                        <a class="node node-magenta" href="#capabilities" aria-label="Jump to Capabilities section">
                             <span class="node-label">Research</span>
                         </a>
                     </div>
@@ -180,12 +180,12 @@
                     <h2 id="contact-title">Have a system to design, review, or rescue?</h2>
                     <p>For engineering leadership, applied AI, secure system design, and research-led software work.</p>
                 </div>
-                <a class="button" href="mailto:laurie@code1885.com">laurie@code1885.com</a>
+                <a class="button" href="#contact" data-email-link>Email Laurie</a>
             </section>
         </main>
 
         <footer class="site-footer">
-            <span>&copy; <span id="year"></span> Code1885 Technologies Ltd. All rights reserved.</span>
+            <span>&copy; <span id="year"></span> Code1885 Technologies. All rights reserved.</span>
             <span>Laurie Ibbs</span>
         </footer>
     </div>
@@ -217,6 +217,16 @@
                 nodeField.style.setProperty('--graph-inverse-y', '0deg');
             });
         }
+
+        const contactUser = [108, 97, 117, 114, 105, 101].map(function (code) {
+            return String.fromCharCode(code);
+        }).join('');
+        const contactHost = ['code', '1885', 'com'].join('.');
+        const contactAddress = contactUser + '@' + contactHost;
+
+        document.querySelectorAll('[data-email-link]').forEach(function (link) {
+            link.href = 'mailto:' + contactAddress;
+        });
     </script>
 </body>
 

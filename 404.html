@@ -4,32 +4,77 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Code1885</title>
-    <meta name="description" content="Holding page - we'll be live soon." />
+    <title>Page not found | Code1885 Technologies</title>
+    <meta name="description" content="The requested Code1885 page could not be found." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles.css" />
-    <link rel="icon" type="image/svg+xml"  href="logo.svg">
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
 
 <body>
-    <main class="card">
-        <div class="stack">
-            <header>
-                <div class="logoWrap" aria-hidden="true">
-                    <img class="header_image" src="logo.svg"/>
-                </div>
-                <h1>Code1885: Laurie Ibbs</h1>
-                <p class="lead">404: Not Found <a href="//code1885.com">Main page</a></p>
-            </header>
+    <div class="site-shell error-shell">
+        <header class="site-header" id="home">
+            <a class="brand" href="index.html" aria-label="Code1885 Technologies home">
+                <img src="logo.svg" alt="" class="brand-mark" />
+                <span class="brand-text">Code1885</span>
+            </a>
 
-            <footer>
-                &copy; <span id="year"></span> Code1885. All rights reserved.
-            </footer>
-        </div>
-    </main>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="index.html#capabilities">Capabilities</a>
+                <a href="index.html#work">Work</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+
+            <a class="button button-small" href="index.html#contact" data-email-link>Get in touch</a>
+        </header>
+
+        <main class="error-main">
+            <section class="error-panel section-panel" aria-labelledby="error-title">
+                <div class="error-copy">
+                    <p class="eyebrow">404</p>
+                    <h1 id="error-title">Not found.</h1>
+                    <p class="hero-text">
+                        The page may have moved, or the URL may not map to a published Code1885 resource.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="button" href="index.html">Return home</a>
+                        <a class="button button-secondary" href="talks/b_sides_2026.html">View BSides deck</a>
+                        <a class="button button-secondary" href="index.html#contact" data-email-link>Contact Laurie</a>
+                    </div>
+                </div>
+
+                <div class="error-brand" aria-hidden="true">
+                    <img src="logo.svg" alt="" />
+                    <div class="error-code">404</div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>&copy; <span id="year"></span> Code1885 Technologies. All rights reserved.</span>
+            <span>Laurie Ibbs</span>
+        </footer>
+    </div>
 
     <script>
-        // Update footer year
         document.getElementById('year').textContent = new Date().getFullYear();
+
+        const contactUser = [108, 97, 117, 114, 105, 101].map(function (code) {
+            return String.fromCharCode(code);
+        }).join('');
+        const contactHost = ['code', '1885', 'com'].join('.');
+        const contactAddress = contactUser + '@' + contactHost;
+
+        document.querySelectorAll('[data-email-link]').forEach(function (link) {
+            link.href = 'mailto:' + contactAddress;
+        });
     </script>
 </body>
 
