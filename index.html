@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>1885</title>
+    <meta name="description" content="Holding page - we'll be live soon." />
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <link rel="icon" type="image/svg+xml"  href="logo.svg">
+</head>
+
+<body>
+    <main class="card">
+        <div class="stack">
+            <header>
+                <div class="logoWrap" aria-hidden="true">
+                    <img class="header_image" src="logo.svg"/>
+                </div>
+                <h1>Code1885: Laurie Ibbs</h1>
+                <p class="lead">Software Developer, Team Lead and Technology Researcher.</p>
+                <p>
+                    Feel free to drop me a line! laurie at code1885 dot com.
+                </p>
+            </header>
+
+            <footer>
+                &copy; <span id="year"></span> Code1885. All rights reserved.
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        // Update footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
