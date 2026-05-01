@@ -4,13 +4,16 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Code1885 Technologies</title>
+    <title>Code1885 Technologies Ltd</title>
     <meta name="description"
-        content="Software engineering, secure systems, graph-based architectures, and applied AI infrastructure." />
+        content="Engineering consultancy and research-led software studio for secure systems, graph-based architectures, and applied AI infrastructure." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles.css" />
     <link rel="icon" type="image/svg+xml" href="logo.svg">
@@ -38,7 +41,7 @@
         <main>
             <section class="hero section-panel" aria-labelledby="hero-title">
                 <div class="hero-copy">
-                    <p class="eyebrow">Code1885 Technologies</p>
+                    <p class="eyebrow">Code1885 Technologies Ltd</p>
                     <h1 id="hero-title">Engineering systems that are built to be tested.</h1>
                     <p class="hero-text">
                         Software engineering, secure systems, graph-based architectures, and applied AI infrastructure.
@@ -51,12 +54,12 @@
 
                     <dl class="hero-meta" aria-label="Leadership summary">
                         <div>
-                            <dt>Lead</dt>
-                            <dd>Laurie Ibbs</dd>
+                            <dt>Leadership</dt>
+                            <dd>Led by Laurie Ibbs</dd>
                         </div>
                         <div>
                             <dt>Focus</dt>
-                            <dd>Software Developer, Team Lead and Technology Researcher</dd>
+                            <dd>Engineering consultancy and research-led software delivery</dd>
                         </div>
                     </dl>
                 </div>
@@ -92,7 +95,10 @@
                         </a>
                     </div>
                     <div class="brand-panel">
-                        <img src="logo.svg" alt="Code1885 logo" class="hero-logo" />
+                        <div class="logo-shimmer">
+                            <img src="logo.svg" alt="Code1885 logo" class="hero-logo" />
+                        </div>
+                        <span class="panel-glyph material-symbols-outlined" aria-hidden="true">graph_3</span>
                     </div>
                 </div>
             </section>
@@ -178,15 +184,15 @@
                 <div>
                     <p class="eyebrow">Contact</p>
                     <h2 id="contact-title">Have a system to design, review, or rescue?</h2>
-                    <p>For engineering leadership, applied AI, secure system design, and research-led software work.</p>
+                    <p>For engineering consultancy, applied AI, secure system design, and research-led software work.</p>
                 </div>
-                <a class="button" href="#contact" data-email-link>Email Laurie</a>
+                <a class="button" href="#contact" data-email-link>Email Code1885</a>
             </section>
         </main>
 
         <footer class="site-footer">
-            <span>&copy; <span id="year"></span> Code1885 Technologies. All rights reserved.</span>
-            <span>Laurie Ibbs</span>
+            <span>&copy; <span id="year"></span> Code1885 Technologies Ltd. All rights reserved.</span>
+            <span>Led by Laurie Ibbs</span>
         </footer>
     </div>
 
@@ -194,6 +200,8 @@
         document.getElementById('year').textContent = new Date().getFullYear();
 
         const nodeField = document.querySelector('.node-field');
+        const brandPanel = document.querySelector('.brand-panel');
+        const panelGlyph = document.querySelector('.panel-glyph');
         let animationFrame = 0;
 
         if (nodeField) {
@@ -207,6 +215,16 @@
                     nodeField.style.setProperty('--graph-rotate-y', (x * 8).toFixed(2) + 'deg');
                     nodeField.style.setProperty('--graph-inverse-x', (y * 12).toFixed(2) + 'deg');
                     nodeField.style.setProperty('--graph-inverse-y', (x * -8).toFixed(2) + 'deg');
+
+                    if (brandPanel) {
+                        const shineX = -45 + (x + 1) * 72;
+                        brandPanel.style.setProperty('--panel-shine-x', shineX.toFixed(2) + '%');
+
+                        if (panelGlyph) {
+                            const glyphVisibility = Math.max(0, 1 - Math.abs(shineX - 28) / 34);
+                            panelGlyph.style.opacity = (glyphVisibility * 0.82).toFixed(2);
+                        }
+                    }
                 });
             });
 
@@ -215,6 +233,14 @@
                 nodeField.style.setProperty('--graph-rotate-y', '0deg');
                 nodeField.style.setProperty('--graph-inverse-x', '0deg');
                 nodeField.style.setProperty('--graph-inverse-y', '0deg');
+
+                if (brandPanel) {
+                    brandPanel.style.setProperty('--panel-shine-x', '-45%');
+                }
+
+                if (panelGlyph) {
+                    panelGlyph.style.opacity = '0';
+                }
             });
         }
 

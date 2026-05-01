@@ -4,12 +4,15 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Page not found | Code1885 Technologies</title>
+    <title>Page not found | Code1885 Technologies Ltd</title>
     <meta name="description" content="The requested Code1885 page could not be found." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" type="text/css" href="styles.css" />
     <link rel="icon" type="image/svg+xml" href="logo.svg">
@@ -52,19 +55,44 @@
 
                 <div class="error-brand" aria-hidden="true">
                     <img src="logo.svg" alt="" />
+                    <span class="panel-glyph material-symbols-outlined" aria-hidden="true">graph_3</span>
                     <div class="error-code">404</div>
                 </div>
             </section>
         </main>
 
         <footer class="site-footer">
-            <span>&copy; <span id="year"></span> Code1885 Technologies. All rights reserved.</span>
-            <span>Laurie Ibbs</span>
+            <span>&copy; <span id="year"></span> Code1885 Technologies Ltd. All rights reserved.</span>
+            <span>Led by Laurie Ibbs</span>
         </footer>
     </div>
 
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
+
+        const errorBrand = document.querySelector('.error-brand');
+        const panelGlyph = document.querySelector('.panel-glyph');
+
+        if (errorBrand) {
+            window.addEventListener('pointermove', function (event) {
+                const x = (event.clientX / window.innerWidth - 0.5) * 2;
+                const shineX = -45 + (x + 1) * 72;
+                errorBrand.style.setProperty('--panel-shine-x', shineX.toFixed(2) + '%');
+
+                if (panelGlyph) {
+                    const glyphVisibility = Math.max(0, 1 - Math.abs(shineX - 28) / 34);
+                    panelGlyph.style.opacity = (glyphVisibility * 0.82).toFixed(2);
+                }
+            });
+
+            window.addEventListener('pointerleave', function () {
+                errorBrand.style.setProperty('--panel-shine-x', '-45%');
+
+                if (panelGlyph) {
+                    panelGlyph.style.opacity = '0';
+                }
+            });
+        }
 
         const contactUser = [108, 97, 117, 114, 105, 101].map(function (code) {
             return String.fromCharCode(code);
